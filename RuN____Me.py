@@ -707,4 +707,4 @@ _ensure_default_admin()
 
 if __name__ == "__main__":
     signal.signal(signal.SIGINT, lambda *_: sys.exit(0))
-    app.run(host="0.0.0.0", port=5090, threaded=True)
+    app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 5090)), threaded=True)
